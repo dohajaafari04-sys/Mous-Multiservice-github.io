@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Nos Services – Mous Multiservice Charleville-Mézières</title>
+<meta name="description" content="Peinture, rénovation, maintenance, livraison, nettoyage, cosmétiques – tous les services de Mous Multiservice dans les Ardennes."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.srv-hero{padding:120px 0 60px;background:var(--bg);position:relative;overflow:hidden}
+.srv-hero-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(176,190,197,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(176,190,197,.08) 1px,transparent 1px);background-size:48px 48px}
+.full-srv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:30px}
+.fsrv-card{background:white;border-radius:var(--r-xl);overflow:hidden;border:1px solid rgba(0,0,0,.07);box-shadow:var(--sh1);transition:transform var(--tr),box-shadow var(--tr),border-color var(--tr)}
+.fsrv-card:hover{transform:translateY(-10px);box-shadow:var(--sh3);border-color:var(--amber)}
+.fsrv-img{height:220px;overflow:hidden;position:relative}
+.fsrv-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.fsrv-card:hover .fsrv-img img{transform:scale(1.08)}
+.fsrv-tag{position:absolute;top:16px;left:16px;background:var(--amber);color:var(--dark2);font-size:.7rem;font-weight:800;padding:5px 14px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em}
+.fsrv-body{padding:26px 28px}
+.fsrv-icon{width:48px;height:48px;border-radius:14px;background:rgba(249,168,37,.12);display:flex;align-items:center;justify-content:center;color:var(--amber-d);margin-bottom:16px;transition:background var(--tr),color var(--tr)}
+.fsrv-card:hover .fsrv-icon{background:var(--amber);color:white}
+.fsrv-body h3{font-family:var(--ffd);font-size:1.15rem;font-weight:800;color:var(--dark2);margin-bottom:10px}
+.fsrv-body p{font-size:.87rem;color:var(--charcoal);line-height:1.7;margin-bottom:18px}
+.fsrv-feats{display:flex;flex-direction:column;gap:8px;margin-bottom:22px}
+.fsrv-feat{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--charcoal)}
+.fsrv-feat::before{content:'✓';width:20px;height:20px;border-radius:50%;background:rgba(67,160,71,.12);color:#2E7D32;font-size:.75rem;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+@media(max-width:480px){.full-srv-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/33767343075" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span>07 67 34 30 75</span>
+</a>
+
+<!-- NAVBAR -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Accueil"><img src="logo.png" alt="Mous Multiservice"/></a>
+    <ul class="nav-menu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="indexservice.html" class="active">Services</a></li>
+      <li><a href="indexabout.html">À Propos</a></li>
+      <li><a href="indexcontact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="tel:+33767343075" class="nav-tel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.2 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        07 67 34 30 75
+      </a>
+      <a href="indexcontact.html" class="btn btn-amber">Devis Gratuit</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mob-menu" id="mob-menu">
+    <a href="index.html">Accueil</a><a href="indexservice.html">Services</a><a href="indexabout.html">À Propos</a><a href="indexcontact.html">Contact</a>
+    <a href="indexcontact.html" class="btn btn-amber">Devis Gratuit</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="srv-hero">
+  <div class="srv-hero-bg"></div>
+  <div class="wrap tc" style="position:relative;z-index:1;padding-top:20px">
+    <div class="chip">Nos Prestations</div>
+    <h1 class="h2" style="font-size:clamp(2.2rem,4vw,3rem)">Tous nos <span>Services</span></h1>
+    <p class="sub ctr" style="margin-bottom:0">Des solutions professionnelles et abordables pour votre maison et votre entreprise dans les Ardennes.</p>
+  </div>
+</div>
+
+<!-- SERVICES GRID -->
+<section class="sec" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="full-srv-grid">
+
+      <!-- Peinture -->
+      <div class="fsrv-card rev">
+        <div class="fsrv-img">
+          <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=700&h=440&fit=crop&auto=format&q=80" alt="Peinture intérieure professionnelle"/>
+          <span class="fsrv-tag">Peinture</span>
+        </div>
+        <div class="fsrv-body">
+          <div class="fsrv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24"><path d="M18 3a3 3 0 01-3 3H3l3 3 3-3H6"/><path d="M13 8l-4 4 4 4 4-4-4-4z"/></svg></div>
+          <h3>Peinture & Rénovation</h3>
+          <p>Peinture intérieure, extérieure, ravalement de façade, plâtrerie, enduits — finitions soignées pour particuliers et professionnels.</p>
+          <div class="fsrv-feats">
+            <div class="fsrv-feat">Peinture intérieure & extérieure</div>
+            <div class="fsrv-feat">Ravalement de façade</div>
+            <div class="fsrv-feat">Plâtrerie & enduits</div>
+            <div class="fsrv-feat">Devis gratuit sous 24h</div>
+          </div>
+          <a href="indexcontact.html" class="btn btn-amber">Demander un Devis</a>
+        </div>
+      </div>
+
+      <!-- Maintenance -->
+      <div class="fsrv-card rev">
+        <div class="fsrv-img">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=700&h=440&fit=crop&auto=format&q=80" alt="Technicien maintenance domicile"/>
+          <span class="fsrv-tag">Maintenance</span>
+        </div>
+        <div class="fsrv-body">
+          <div class="fsrv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>Maintenance à Domicile</h3>
+          <p>Plomberie, électricité, serrurerie, menuiserie et petits travaux — intervention rapide dans les Ardennes et le Grand Est.</p>
+          <div class="fsrv-feats">
+            <div class="fsrv-feat">Plomberie & robinetterie</div>
+            <div class="fsrv-feat">Électricité générale</div>
+            <div class="fsrv-feat">Serrurerie & sécurité</div>
+            <div class="fsrv-feat">Intervention sous 24h</div>
+          </div>
+          <a href="indexcontact.html" class="btn btn-amber">Demander un Devis</a>
+        </div>
+      </div>
+
+      <!-- Livraison -->
+      <div class="fsrv-card rev">
+        <div class="fsrv-img">
+          <img src="https://images.unsplash.com/photo-1600518464441-9154a4dea21b?w=700&h=440&fit=crop&auto=format&q=80" alt="Déménagement transport meubles"/>
+          <span class="fsrv-tag">Livraison</span>
+        </div>
+        <div class="fsrv-body">
+          <div class="fsrv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+          <h3>Livraison & Déménagement</h3>
+          <p>Transport de meubles, déménagement complet, livraison de marchandises — service soigneux et abordable dans toute la région.</p>
+          <div class="fsrv-feats">
+            <div class="fsrv-feat">Déménagement complet</div>
+            <div class="fsrv-feat">Transport de meubles lourds</div>
+            <div class="fsrv-feat">Livraison de colis & marchandises</div>
+            <div class="fsrv-feat">Emballage & protection inclus</div>
+          </div>
+          <a href="indexcontact.html" class="btn btn-amber">Demander un Devis</a>
+        </div>
+      </div>
+
+      <!-- Nettoyage -->
+      <div class="fsrv-card rev">
+        <div class="fsrv-img">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=700&h=440&fit=crop&auto=format&q=80" alt="Nettoyage professionnel maison"/>
+          <span class="fsrv-tag">Nettoyage</span>
+        </div>
+        <div class="fsrv-body">
+          <div class="fsrv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+          <h3>Nettoyage Professionnel</h3>
+          <p>Nettoyage de maisons, appartements, bureaux, chantiers post-travaux — résultat impeccable avec des produits adaptés.</p>
+          <div class="fsrv-feats">
+            <div class="fsrv-feat">Nettoyage post-chantier</div>
+            <div class="fsrv-feat">Remise en état de logements</div>
+            <div class="fsrv-feat">Bureaux & locaux professionnels</div>
+            <div class="fsrv-feat">Contrats d'entretien régulier</div>
+          </div>
+          <a href="indexcontact.html" class="btn btn-amber">Demander un Devis</a>
+        </div>
+      </div>
+
+      <!-- Cosmétiques -->
+      <div class="fsrv-card rev">
+        <div class="fsrv-img">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=700&h=440&fit=crop&auto=format&q=80" alt="Cosmétiques produits beauté naturels"/>
+          <span class="fsrv-tag">Cosmétiques</span>
+        </div>
+        <div class="fsrv-body">
+          <div class="fsrv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+          <h3>Cosmétiques & Beauté</h3>
+          <p>Vente et livraison de produits cosmétiques de qualité — soins capillaires, produits de beauté naturels et certifiés.</p>
+          <div class="fsrv-feats">
+            <div class="fsrv-feat">Produits naturels certifiés</div>
+            <div class="fsrv-feat">Soins capillaires premium</div>
+            <div class="fsrv-feat">Livraison à domicile</div>
+            <div class="fsrv-feat">Conseils personnalisés</div>
+          </div>
+          <a href="indexcontact.html" class="btn btn-amber">Commander</a>
+        </div>
+      </div>
+
+      <!-- Réseau Pro -->
+      <div class="fsrv-card rev">
+        <div class="fsrv-img">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=700&h=440&fit=crop&auto=format&q=80" alt="Réseau professionnels artisans"/>
+          <span class="fsrv-tag">Réseau Pro</span>
+        </div>
+        <div class="fsrv-body">
+          <div class="fsrv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+          <h3>Réseau de Professionnels</h3>
+          <p>Mise en relation avec des artisans, techniciens et spécialistes vérifiés pour tous vos projets dans les Ardennes.</p>
+          <div class="fsrv-feats">
+            <div class="fsrv-feat">Artisans certifiés RGE</div>
+            <div class="fsrv-feat">Architectes & designers</div>
+            <div class="fsrv-feat">Techniciens spécialisés</div>
+            <div class="fsrv-feat">Mise en relation gratuite</div>
+          </div>
+          <a href="indexcontact.html" class="btn btn-amber">Trouver un Pro</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="wrap">
+    <h2>Un Service Sur Mesure ?</h2>
+    <p>Contactez-nous — devis gratuit et sans engagement</p>
+    <a href="indexcontact.html" class="btn btn-dark btn-lg">Nous Contacter</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-brand">
+      <img class="ft-logo-img" src="logo.png" alt="Mous Multiservice"/>
+      <p>Votre partenaire multiservice de confiance à Charleville-Mézières et dans les Ardennes.</p>
+      <address>
+        <strong style="color:white;font-size:.88rem">Hraiba Moustafa</strong><br/>
+        26 rue Pierre Brossolette<br/>08000 Charleville-Mézières, France<br/>
+        <a href="tel:+33767343075">📞 07 67 34 30 75</a><br/>
+        <a href="mailto:Moustafa.hraiba@laposte.net">✉ Moustafa.hraiba@laposte.net</a>
+      </address>
+      <div class="ft-social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" width="17"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="https://wa.me/33767343075" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" width="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+      </div>
+    </div>
+    <div class="ft-cols">
+      <div class="ft-col">
+        <h4>Services</h4>
+        <a href="indexservice.html">Peinture & Rénovation</a><a href="indexservice.html">Maintenance à Domicile</a>
+        <a href="indexservice.html">Livraison & Déménagement</a><a href="indexservice.html">Nettoyage Professionnel</a>
+        <a href="indexservice.html">Cosmétiques & Beauté</a><a href="indexservice.html">Réseau de Professionnels</a>
+      </div>
+      <div class="ft-col">
+        <h4>Entreprise</h4>
+        <a href="indexabout.html">À Propos</a><a href="indexabout.html">Notre Histoire</a>
+        <a href="indexcontact.html">Contact</a><a href="#">Mentions légales</a><a href="#">Confidentialité</a>
+      </div>
+      <div class="ft-col">
+        <h4>Contact Direct</h4>
+        <a href="tel:+33767343075">📞 07 67 34 30 75</a>
+        <a href="mailto:Moustafa.hraiba@laposte.net">✉ Moustafa.hraiba@laposte.net</a>
+        <span>26 rue Pierre Brossolette</span><span>08000 Charleville-Mézières</span><span>France 🇫🇷</span>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2025 Mous Multiservice – Hraiba Moustafa. Tous droits réservés.</p>
+    <div class="ft-links"><a href="#">Mentions légales</a><a href="#">Confidentialité</a></div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('load',()=>{setTimeout(()=>{document.getElementById('loader').classList.add('out');},1800);});
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>30);},{passive:true});
+function toggleMob(){document.getElementById('hamburger').classList.toggle('on');document.getElementById('mob-menu').classList.toggle('on');}
+const RO=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');RO.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -50px 0px'});
+document.querySelectorAll('.rev,.rev-l,.rev-r').forEach((el,i)=>{el.style.transitionDelay=(i*0.045)+'s';RO.observe(el);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.getElementById('hamburger').classList.remove('on');document.getElementById('mob-menu').classList.remove('on');}});
+</script>
+</body>
+</html>

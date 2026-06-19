@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>À Propos – Mous Multiservice – Hraiba Moustafa Charleville-Mézières</title>
+<meta name="description" content="Découvrez l'histoire de Mous Multiservice et de son fondateur Hraiba Moustafa, artisan professionnel à Charleville-Mézières."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.about-hero{padding:130px 0 70px;background:var(--dark2);position:relative;overflow:hidden;text-align:center}
+.about-hero-bg{position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(249,168,37,.08) 1px,transparent 0);background-size:28px 28px}
+.about-hero h1{font-family:var(--ffd);font-size:clamp(2.2rem,4vw,3.2rem);font-weight:900;color:white;margin-bottom:16px}
+.about-hero p{font-size:1rem;color:rgba(255,255,255,.6);max-width:520px;margin:0 auto;line-height:1.7}
+.about-story-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.asg-img{position:relative;border-radius:var(--r-xl);overflow:hidden;height:520px;box-shadow:var(--sh3)}
+.asg-img img{width:100%;height:100%;object-fit:cover;object-position:top}
+.asg-badge{position:absolute;bottom:24px;left:24px;right:24px;background:white;border-radius:var(--r-md);padding:16px 20px;display:flex;align-items:center;gap:14px;box-shadow:var(--sh2)}
+.asg-badge-icon{width:46px;height:46px;border-radius:12px;background:var(--amber);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.asg-badge strong{font-size:1rem;font-weight:900;color:var(--dark2);display:block}
+.asg-badge span{font-size:.75rem;color:var(--charcoal)}
+.about-txt{display:flex;flex-direction:column;gap:20px}
+.about-p{font-size:.95rem;color:var(--charcoal);line-height:1.85}
+.vals-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0}
+.val-it{display:flex;align-items:flex-start;gap:12px;background:var(--bg);padding:16px;border-radius:var(--r-md);transition:transform var(--tr)}
+.val-it:hover{transform:translateY(-3px)}
+.val-icon{width:40px;height:40px;flex-shrink:0;border-radius:10px;background:rgba(249,168,37,.12);display:flex;align-items:center;justify-content:center;color:var(--amber-d)}
+.val-it h4{font-size:.87rem;font-weight:700;color:var(--dark2);margin-bottom:3px}
+.val-it p{font-size:.77rem;color:var(--charcoal);line-height:1.45}
+/* Stats section */
+.stats-sec{background:linear-gradient(135deg,#0f1923 0%,var(--dark2) 50%,#0f1923 100%);position:relative;overflow:hidden}
+.stats-pat{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle at 1px 1px,rgba(249,168,37,.08) 1px,transparent 0);background-size:32px 32px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;text-align:center;position:relative;z-index:1}
+.stat-it{padding:20px 0;border-right:1px solid rgba(255,255,255,.07)}
+.stat-it:last-child{border-right:none}
+.stat-it strong{font-family:var(--ffd);font-size:clamp(2.4rem,3.5vw,3.2rem);font-weight:900;color:var(--amber);display:block}
+.stat-it p{font-size:.82rem;font-weight:600;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-top:8px}
+/* Timeline */
+.timeline{position:relative;padding:0 0 40px;max-width:700px;margin:56px auto 0}
+.timeline::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:rgba(0,0,0,.08);transform:translateX(-50%)}
+.tl-item{display:flex;gap:32px;align-items:flex-start;margin-bottom:48px;position:relative}
+.tl-item:nth-child(odd){flex-direction:row-reverse;text-align:right}
+.tl-year{position:absolute;left:50%;transform:translateX(-50%);background:var(--amber);color:var(--dark2);font-weight:800;font-size:.78rem;padding:5px 14px;border-radius:20px;top:0;white-space:nowrap;z-index:1}
+.tl-content{flex:1;background:var(--bg);border-radius:var(--r-md);padding:20px 22px;box-shadow:var(--sh1);margin-top:28px}
+.tl-content h4{font-family:var(--ffd);font-size:.95rem;font-weight:800;color:var(--dark2);margin-bottom:6px}
+.tl-content p{font-size:.82rem;color:var(--charcoal);line-height:1.6}
+@media(max-width:1024px){.about-story-grid{grid-template-columns:1fr;gap:40px}.asg-img{height:380px}.stats-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.vals-grid{grid-template-columns:1fr}.stats-grid{grid-template-columns:1fr 1fr}.timeline::before{left:20px}.tl-item,.tl-item:nth-child(odd){flex-direction:column;text-align:left}.tl-year{left:20px;transform:none}.tl-content{margin-left:48px;margin-top:36px}}
+</style>
+</head>
+<body>
+
+
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/33767343075" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span>07 67 34 30 75</span>
+</a>
+
+<!-- NAVBAR -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Accueil"><img src="logo.png" alt="Mous Multiservice"/></a>
+    <ul class="nav-menu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="indexservice.html">Services</a></li>
+      <li><a href="indexabout.html" class="active">À Propos</a></li>
+      <li><a href="indexcontact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="tel:+33767343075" class="nav-tel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.2 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        07 67 34 30 75
+      </a>
+      <a href="indexcontact.html" class="btn btn-amber">Devis Gratuit</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu" onclick="toggleMob()"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mob-menu" id="mob-menu">
+    <a href="index.html">Accueil</a><a href="indexservice.html">Services</a><a href="indexabout.html">À Propos</a><a href="indexcontact.html">Contact</a>
+    <a href="indexcontact.html" class="btn btn-amber">Devis Gratuit</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="about-hero">
+  <div class="about-hero-bg"></div>
+  <div class="wrap" style="position:relative;z-index:1">
+    <div class="chip">Notre Histoire</div>
+    <h1>Hraiba Moustafa —<br/><span style="color:var(--amber)">Fondateur Mous Multiservice</span></h1>
+    <p>Artisan passionné basé à Charleville-Mézières, au service des particuliers et professionnels des Ardennes depuis plusieurs années.</p>
+  </div>
+</div>
+
+<!-- STORY -->
+<section class="sec" style="background:white">
+  <div class="wrap">
+    <div class="about-story-grid">
+      <div class="asg-img rev-l">
+        <img src="https://images.unsplash.com/photo-1615800002234-c2ee276e9a8c?w=600&h=750&fit=crop&crop=top&auto=format&q=85" alt="Hraiba Moustafa Fondateur Mous Multiservice"/>
+        <div class="asg-badge">
+          <div class="asg-badge-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" width="22"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div>
+            <strong>Hraiba Moustafa — Fondateur</strong>
+            <span>Artisan qualifié · Charleville-Mézières</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-txt rev-r">
+        <div class="chip">Notre Histoire</div>
+        <h2 class="h2" style="text-align:left">Bâtis sur la <span>Confiance</span>,<br/>Livrés avec Soin</h2>
+        <p class="about-p">Mous Multiservice est né de la passion de Moustafa Hraiba pour le travail bien fait. Installé au 26 rue Pierre Brossolette à Charleville-Mézières, il a créé cette entreprise avec une vision simple : offrir à chaque habitant des Ardennes des services professionnels, fiables et abordables.</p>
+        <p class="about-p">De la peinture au déménagement, de la maintenance à la livraison — Mous Multiservice répond à tous vos besoins avec le même engagement : qualité, ponctualité et satisfaction garantie.</p>
+        <div class="vals-grid">
+          <div class="val-it">
+            <div class="val-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><h4>Travail de Qualité</h4><p>Finitions soignées garanties</p></div>
+          </div>
+          <div class="val-it">
+            <div class="val-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><h4>Ponctualité</h4><p>Respect des délais et horaires</p></div>
+          </div>
+          <div class="val-it">
+            <div class="val-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div><h4>Devis Gratuit</h4><p>Transparent, sans frais cachés</p></div>
+          </div>
+          <div class="val-it">
+            <div class="val-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><path d="M22 16.92v3a2 2 0 01-2.18 2"/></svg></div>
+            <div><h4>Disponible 7j/7</h4><p>Toujours là quand vous avez besoin</p></div>
+          </div>
+        </div>
+        <a href="indexcontact.html" class="btn btn-amber btn-lg">Nous Contacter</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-sec sec-sm">
+  <div class="stats-pat"></div>
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-it rev"><strong class="counter" data-target="500">0</strong><p>Clients Satisfaits</p></div>
+      <div class="stat-it rev"><strong class="counter" data-target="8">0</strong><p>Ans d'Expérience</p></div>
+      <div class="stat-it rev"><strong class="counter" data-target="6">0</strong><p>Types de Services</p></div>
+      <div class="stat-it rev"><strong><span class="counter" data-target="100">0</span>%</strong><p>Devis Gratuit</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="sec" style="background:var(--bg)">
+  <div class="wrap">
+    <div class="tc rev"><div class="chip">Notre Parcours</div></div>
+    <h2 class="h2 tc rev">L'Évolution de <span>Mous Multiservice</span></h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-year">Début</span>
+        <div class="tl-content rev">
+          <h4>🔨 Les Premiers Pas</h4>
+          <p>Moustafa débute son activité à Charleville-Mézières avec la peinture et la maintenance à domicile. Qualité et bouche-à-oreille.</p>
+        </div>
+        <div style="flex:1"></div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">Extension</span>
+        <div style="flex:1"></div>
+        <div class="tl-content rev">
+          <h4>📦 Livraison & Déménagement</h4>
+          <p>Développement des services de transport, livraison et aide au déménagement pour les particuliers et entreprises des Ardennes.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">Croissance</span>
+        <div class="tl-content rev">
+          <h4>✨ Nettoyage & Cosmétiques</h4>
+          <p>Ajout des services de nettoyage professionnel et distribution de produits cosmétiques. L'offre s'élargit pour répondre à tous les besoins.</p>
+        </div>
+        <div style="flex:1"></div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">Aujourd'hui</span>
+        <div style="flex:1"></div>
+        <div class="tl-content rev">
+          <h4>🌟 Mous Multiservice Complet</h4>
+          <p>6 services, 500+ clients satisfaits, une réputation solide dans les Ardennes et le Grand Est. L'aventure continue !</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="wrap">
+    <h2>Travaillons Ensemble</h2>
+    <p>Un projet ? Une question ? Contactez Moustafa directement</p>
+    <a href="indexcontact.html" class="btn btn-dark btn-lg">Prendre Contact</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-brand">
+      <img class="ft-logo-img" src="logo.png" alt="Mous Multiservice"/>
+      <p>Votre partenaire multiservice de confiance à Charleville-Mézières et dans les Ardennes.</p>
+      <address>
+        <strong style="color:white;font-size:.88rem">Hraiba Moustafa</strong><br/>
+        26 rue Pierre Brossolette<br/>08000 Charleville-Mézières, France<br/>
+        <a href="tel:+33767343075">📞 07 67 34 30 75</a><br/>
+        <a href="mailto:Moustafa.hraiba@laposte.net">✉ Moustafa.hraiba@laposte.net</a>
+      </address>
+      <div class="ft-social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" width="17"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="https://wa.me/33767343075" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" width="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+      </div>
+    </div>
+    <div class="ft-cols">
+      <div class="ft-col">
+        <h4>Services</h4>
+        <a href="indexservice.html">Peinture & Rénovation</a><a href="indexservice.html">Maintenance à Domicile</a>
+        <a href="indexservice.html">Livraison & Déménagement</a><a href="indexservice.html">Nettoyage Professionnel</a>
+        <a href="indexservice.html">Cosmétiques & Beauté</a><a href="indexservice.html">Réseau de Professionnels</a>
+      </div>
+      <div class="ft-col">
+        <h4>Entreprise</h4>
+        <a href="indexabout.html">À Propos</a><a href="indexabout.html">Notre Histoire</a>
+        <a href="indexcontact.html">Contact</a><a href="#">Mentions légales</a><a href="#">Confidentialité</a>
+      </div>
+      <div class="ft-col">
+        <h4>Contact Direct</h4>
+        <a href="tel:+33767343075">📞 07 67 34 30 75</a>
+        <a href="mailto:Moustafa.hraiba@laposte.net">✉ Moustafa.hraiba@laposte.net</a>
+        <span>26 rue Pierre Brossolette</span><span>08000 Charleville-Mézières</span><span>France 🇫🇷</span>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2025 Mous Multiservice – Hraiba Moustafa. Tous droits réservés.</p>
+    <div class="ft-links"><a href="#">Mentions légales</a><a href="#">Confidentialité</a></div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('load',()=>{setTimeout(()=>{document.getElementById('loader').classList.add('out');},1800);});
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>30);},{passive:true});
+function toggleMob(){document.getElementById('hamburger').classList.toggle('on');document.getElementById('mob-menu').classList.toggle('on');}
+const RO=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');RO.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -50px 0px'});
+document.querySelectorAll('.rev,.rev-l,.rev-r').forEach((el,i)=>{el.style.transitionDelay=(i*0.045)+'s';RO.observe(el);});
+const done=new Set();
+const CO=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)animC(e.target);});},{threshold:0.5});
+document.querySelectorAll('.counter').forEach(el=>CO.observe(el));
+function animC(el){if(done.has(el))return;done.add(el);const t=parseInt(el.dataset.target),d=1800,s=performance.now();(function tick(n){const p=Math.min((n-s)/d,1),e=1-Math.pow(1-p,3);el.textContent=Math.floor(e*t).toLocaleString();if(p<1)requestAnimationFrame(tick);else el.textContent=t.toLocaleString();})(performance.now());}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.getElementById('hamburger').classList.remove('on');document.getElementById('mob-menu').classList.remove('on');}});
+</script>
+</body>
+</html>

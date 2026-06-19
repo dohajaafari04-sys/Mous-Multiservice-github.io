@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mous Multiservice – Tous types de services – Charleville-Mézières</title>
+<meta name="description" content="Mous Multiservice à Charleville-Mézières – Services à domicile, rénovation, peinture, maintenance, livraison et plus. Hraiba Moustafa."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+/* ── HERO ── */
+.hero{position:relative;min-height:100vh;padding-top:88px;display:flex;align-items:center;overflow:hidden;background:var(--bg)}
+.hero-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(176,190,197,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(176,190,197,.07) 1px,transparent 1px);background-size:60px 60px}
+.hero-glow{position:absolute;top:-100px;right:-60px;width:750px;height:750px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(249,168,37,.16) 0%,transparent 65%);animation:glowpulse 6s ease-in-out infinite alternate}
+@keyframes glowpulse{from{transform:scale(1)}to{transform:scale(1.15)}}
+.hero-inner{max-width:1240px;margin:0 auto;padding:60px 24px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative;z-index:1;width:100%}
+.hero-left{display:flex;flex-direction:column;gap:22px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;color:var(--charcoal);background:white;border:1px solid rgba(0,0,0,.09);padding:8px 16px;border-radius:50px;width:fit-content;box-shadow:var(--sh1);animation:fadeu .5s ease both}
+.badge-dot{width:8px;height:8px;border-radius:50%;background:#43A047;flex-shrink:0;animation:bdot 2s ease-in-out infinite}
+@keyframes bdot{0%,100%{box-shadow:0 0 0 3px rgba(67,160,71,.2)}50%{box-shadow:0 0 0 7px rgba(67,160,71,.07)}}
+.hero-h1{font-family:var(--ffd);font-size:clamp(2.5rem,4.8vw,3.8rem);font-weight:900;line-height:1.06;color:var(--dark2);animation:fadeu .6s .08s ease both}
+.hero-h1 .hl{color:var(--amber);position:relative;display:inline-block}
+.hero-h1 .hl::after{content:'';position:absolute;bottom:2px;left:0;right:0;height:4px;background:var(--amber);border-radius:2px;opacity:.3}
+.hero-p{font-size:1.05rem;color:var(--charcoal);line-height:1.75;max-width:470px;animation:fadeu .6s .16s ease both}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;animation:fadeu .6s .24s ease both}
+.hero-stats{display:flex;align-items:center;gap:24px;flex-wrap:wrap;animation:fadeu .6s .32s ease both;padding-top:4px}
+.hstat strong{font-family:var(--ffd);font-size:1.9rem;font-weight:900;color:var(--dark2);display:block}
+.hstat span{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--charcoal)}
+.hstat-div{width:1px;height:46px;background:rgba(0,0,0,.1)}
+.hero-right{position:relative;display:flex;justify-content:center;animation:fader .7s .1s ease both}
+.hero-photo-wrap{position:relative;width:100%;max-width:500px}
+.hero-photo-bg{position:absolute;inset:-16px;border-radius:var(--r-2xl);background:white;box-shadow:var(--sh3);z-index:0}
+.hero-photo-inner{position:relative;z-index:1;border-radius:var(--r-2xl);overflow:hidden;aspect-ratio:4/5;background:linear-gradient(135deg,#e8edf2,#d4dce5)}
+.hero-photo-inner img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .5s ease}
+.hero-photo-inner:hover img{transform:scale(1.04)}
+.hcard{position:absolute;z-index:3;background:white;border-radius:var(--r-md);box-shadow:0 12px 40px rgba(0,0,0,.13);padding:14px 18px}
+.hcard-rating{top:24px;left:-28px;display:flex;align-items:center;gap:12px;animation:fc1 4s ease-in-out infinite}
+.hcard-services{top:32px;right:-22px;display:flex;align-items:center;gap:10px;background:var(--dark2);animation:fc2 4s .8s ease-in-out infinite}
+.hcard-booked{bottom:28px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;width:240px;animation:fc3 4s .4s ease-in-out infinite}
+@keyframes fc1{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes fc2{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes fc3{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-6px)}}
+.hcard-icon{width:38px;height:38px;border-radius:10px;background:rgba(249,168,37,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hcard-icon.amb{background:var(--amber)}
+.hcard-icon.grn{background:rgba(67,160,71,.15)}
+.hc-label{font-size:.66rem;font-weight:600;color:var(--slate);text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:2px}
+.hc-val{font-size:.9rem;font-weight:800;color:var(--dark2)}
+.hc-val.w{color:white}
+.hc-sub{font-size:.68rem;color:var(--slate);display:block}
+.hc-sub.w{color:rgba(255,255,255,.55)}
+.stars-s{font-size:.7rem;color:var(--amber);letter-spacing:1px;display:block}
+/* Trust bar */
+.trust-bar{background:linear-gradient(90deg,#1a1a1a 0%,#212121 50%,#1a1a1a 100%);padding:20px 24px;border-bottom:2px solid rgba(249,168,37,.2)}
+.trust-inner{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;color:rgba(255,255,255,.85);white-space:nowrap}
+.trust-item svg{color:var(--amber);flex-shrink:0}
+.trust-dot{width:4px;height:4px;border-radius:50%;background:var(--amber);opacity:.6}
+/* How it works */
+.hiw{background:white}
+.hiw-grid{display:flex;align-items:flex-start;justify-content:center;gap:0;flex-wrap:wrap}
+.hiw-step{flex:1;min-width:190px;max-width:250px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:40px 20px;background:white;border-radius:var(--r-xl);border:1px solid rgba(0,0,0,.06);box-shadow:var(--sh1);position:relative;transition:transform var(--tr),box-shadow var(--tr)}
+.hiw-step:hover{transform:translateY(-8px);box-shadow:var(--sh3)}
+.step-num{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--amber);color:var(--dark2);font-size:.7rem;font-weight:800;padding:4px 14px;border-radius:20px;letter-spacing:.05em}
+.hiw-img{width:80px;height:80px;border-radius:20px;overflow:hidden;box-shadow:var(--sh1);flex-shrink:0}
+.hiw-img img{width:100%;height:100%;object-fit:cover}
+.hiw-step h3{font-family:var(--ffd);font-size:.95rem;font-weight:800;color:var(--dark2)}
+.hiw-step p{font-size:.8rem;color:var(--charcoal);line-height:1.6}
+.hiw-arr{font-size:1.6rem;color:var(--amber);font-weight:900;padding:0 8px;margin-top:40px}
+/* Services */
+.home-srv{background:var(--bg)}
+.srv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:26px}
+.srv-card{background:white;border-radius:var(--r-xl);overflow:hidden;border:1px solid rgba(0,0,0,.06);box-shadow:var(--sh1);transition:transform var(--tr),box-shadow var(--tr),border-color var(--tr);cursor:pointer}
+.srv-card:hover{transform:translateY(-10px);box-shadow:var(--sh3);border-color:var(--amber)}
+.srv-card-img{height:210px;overflow:hidden;position:relative}
+.srv-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.srv-card:hover .srv-card-img img{transform:scale(1.07)}
+.srv-card-img-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(26,26,26,.5) 0%,transparent 60%)}
+.srv-card-body{padding:22px 24px}
+.srv-icon{width:44px;height:44px;border-radius:12px;background:rgba(249,168,37,.12);display:flex;align-items:center;justify-content:center;color:var(--amber-d);margin-bottom:14px;transition:background var(--tr),color var(--tr)}
+.srv-card:hover .srv-icon{background:var(--amber);color:white}
+.srv-card h3{font-family:var(--ffd);font-size:1.04rem;font-weight:800;color:var(--dark2);margin-bottom:8px}
+.srv-card p{font-size:.85rem;color:var(--charcoal);line-height:1.65;margin-bottom:16px}
+.srv-link{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;color:var(--amber-d);transition:gap var(--tr)}
+.srv-card:hover .srv-link{gap:11px}
+/* Stats */
+.stats-sec{background:linear-gradient(135deg,#0f1923 0%,var(--dark2) 50%,#0f1923 100%);position:relative;overflow:hidden}
+.stats-pat{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle at 1px 1px,rgba(249,168,37,.08) 1px,transparent 0);background-size:32px 32px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;text-align:center;position:relative;z-index:1}
+.stat-it{padding:20px 0;border-right:1px solid rgba(255,255,255,.07)}
+.stat-it:last-child{border-right:none}
+.stat-it strong{font-family:var(--ffd);font-size:clamp(2.4rem,3.5vw,3.2rem);font-weight:900;color:var(--amber);display:block}
+.stat-it p{font-size:.82rem;font-weight:600;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-top:8px}
+/* Testimonials */
+.testi-sec{background:var(--bg)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tcard{padding:30px;border-radius:var(--r-xl);border:1px solid rgba(0,0,0,.07);background:white;box-shadow:var(--sh1);transition:transform var(--tr),box-shadow var(--tr);position:relative}
+.tcard:hover{transform:translateY(-6px);box-shadow:var(--sh2)}
+.tcard.feat{background:var(--dark2);border-color:transparent;transform:scale(1.04);box-shadow:var(--sh3)}
+.tcard.feat p{color:rgba(255,255,255,.75)}
+.tcard-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.tcard-av{width:52px;height:52px;border-radius:50%;overflow:hidden;flex-shrink:0;background:var(--bg)}
+.tcard-av img{width:100%;height:100%;object-fit:cover}
+.tcard-head h4{font-size:.9rem;font-weight:700;color:var(--dark2)}
+.tcard.feat .tcard-head h4{color:white}
+.tcard-head p{font-size:.75rem;color:var(--charcoal)}
+.tcard.feat .tcard-head p{color:var(--slate)}
+.tc-stars{color:var(--amber);font-size:.78rem;letter-spacing:1px}
+.tcard>p{font-size:.87rem;line-height:1.75;color:var(--charcoal);font-style:italic}
+.feat-badge{position:absolute;top:18px;right:18px;background:var(--amber);color:var(--dark2);font-size:.68rem;font-weight:800;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:.06em}
+/* Responsive home-specific */
+@media(max-width:1024px){.hero-inner{grid-template-columns:1fr;gap:40px}.hero-right{max-width:460px;margin:0 auto}.stats-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.hero-h1{font-size:2.2rem}.testi-grid{grid-template-columns:1fr}.tcard.feat{transform:none}.hiw-grid{flex-direction:column;align-items:center}.hiw-arr{transform:rotate(90deg);margin:-4px 0}.stats-grid{grid-template-columns:1fr 1fr}.hcard-rating{left:-8px}.hcard-services{right:-8px}}
+@media(max-width:480px){.hero-btns{flex-direction:column}.btn-lg{width:100%;justify-content:center}.hero-stats{gap:14px}.stats-grid{grid-template-columns:1fr 1fr;gap:20px}.srv-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/33767343075" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Mous Multiservice">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span>07 67 34 30 75</span>
+</a>
+
+<!-- NAVBAR -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Mous Multiservice Accueil">
+      <img src="logo.png" alt="Mous Multiservice"/>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="active">Accueil</a></li>
+      <li><a href="indexservice.html">Services</a></li>
+      <li><a href="indexabout.html">À Propos</a></li>
+      <li><a href="indexcontact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="tel:+33767343075" class="nav-tel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.2 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        07 67 34 30 75
+      </a>
+      <a href="indexcontact.html" class="btn btn-amber">Devis Gratuit</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu" onclick="toggleMob()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mob-menu" id="mob-menu">
+    <a href="index.html">Accueil</a>
+    <a href="indexservice.html">Services</a>
+    <a href="indexabout.html">À Propos</a>
+    <a href="indexcontact.html">Contact</a>
+    <a href="indexcontact.html" class="btn btn-amber">Devis Gratuit</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Entreprise agréée à Charleville-Mézières
+      </div>
+      <h1 class="hero-h1">
+        Tous vos Services,<br/>
+        <span class="hl">Un Seul Appel</span>
+      </h1>
+      <p class="hero-p">De la rénovation à la maintenance, de la peinture à la livraison — Mous Multiservice vous connecte avec les meilleurs professionnels des Ardennes.</p>
+      <div class="hero-btns">
+        <a href="indexservice.html" class="btn btn-amber btn-lg">Voir nos Services</a>
+        <a href="indexcontact.html" class="btn btn-outline btn-lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          Devis Gratuit
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat">
+          <strong class="counter" data-target="500">0</strong>
+          <span>Clients Satisfaits</span>
+        </div>
+        <div class="hstat-div"></div>
+        <div class="hstat">
+          <strong class="counter" data-target="6">0</strong>
+          <span>Services</span>
+        </div>
+        <div class="hstat-div"></div>
+        <div class="hstat">
+          <strong><span class="counter" data-target="100">0</span>%</strong>
+          <span>Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-bg"></div>
+        <div class="hero-photo-inner">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&h=750&fit=crop&crop=top&auto=format&q=85" alt="Technicien Mous Multiservice Charleville-Mézières"/>
+        </div>
+        <div class="hcard hcard-rating">
+          <div class="hcard-icon">
+            <svg viewBox="0 0 24 24" fill="#F9A825" width="20"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div>
+            <span class="hc-label">Note clients</span>
+            <strong class="hc-val">4.9 / 5.0</strong>
+            <span class="stars-s">★★★★★</span>
+            <span class="hc-sub">+500 avis vérifiés</span>
+          </div>
+        </div>
+        <div class="hcard hcard-services">
+          <div class="hcard-icon amb">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" width="18"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <div>
+            <strong class="hc-val w">6 Services</strong>
+            <span class="hc-sub w">Tout en un</span>
+            <span class="hc-sub w">Ardennes – Grand Est</span>
+          </div>
+        </div>
+        <div class="hcard hcard-booked">
+          <div class="hcard-icon grn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2.5" width="18"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div>
+            <strong class="hc-val" style="font-size:.83rem">Intervention confirmée !</strong>
+            <span class="hc-sub">Il y a 15 min · Charleville</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Professionnels Vérifiés</div>
+    <div class="trust-dot"></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Intervention Rapide</div>
+    <div class="trust-dot"></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"><polyline points="20 6 9 17 4 12"/></svg>Devis Gratuit</div>
+    <div class="trust-dot"></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"><path d="M22 16.92v3a2 2 0 01-2.18 2"/></svg>Disponible 7j/7</div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="hiw sec">
+  <div class="wrap">
+    <div class="tc rev"><div class="chip">Processus Simple</div></div>
+    <h2 class="h2 tc rev">Comment ça <span>Fonctionne</span></h2>
+    <p class="sub ctr rev">Réservez un professionnel en 3 étapes rapides</p>
+    <div class="hiw-grid">
+      <div class="hiw-step rev">
+        <span class="step-num">01</span>
+        <div class="hiw-img"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=160&h=160&fit=crop&crop=face&auto=format&q=80" alt="Contactez-nous"/></div>
+        <h3>Contactez-nous</h3>
+        <p>Appelez, WhatsApp ou remplissez le formulaire en ligne — disponible 7j/7.</p>
+      </div>
+      <div class="hiw-arr">→</div>
+      <div class="hiw-step rev">
+        <span class="step-num">02</span>
+        <div class="hiw-img"><img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=160&h=160&fit=crop&auto=format&q=80" alt="Planifier"/></div>
+        <h3>Planifiez le Créneau</h3>
+        <p>Choisissez votre date et heure. Devis gratuit et sans engagement.</p>
+      </div>
+      <div class="hiw-arr">→</div>
+      <div class="hiw-step rev">
+        <span class="step-num">03</span>
+        <div class="hiw-img"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=160&h=160&fit=crop&auto=format&q=80" alt="Professionnel arrive"/></div>
+        <h3>Le Pro Intervient</h3>
+        <p>Notre technicien arrive à l'heure et réalise un travail soigné et garanti.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section class="home-srv sec">
+  <div class="wrap">
+    <div class="tc rev"><div class="chip">Nos Services</div></div>
+    <h2 class="h2 tc rev">Des Services <span>Pour Tout</span></h2>
+    <p class="sub ctr rev">Peinture, rénovation, maintenance, livraison et bien plus — à Charleville-Mézières et dans les Ardennes.</p>
+    <div class="srv-grid">
+      <div class="srv-card rev">
+        <div class="srv-card-img">
+          <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=600&h=400&fit=crop&auto=format&q=80" alt="Peinture rénovation Charleville"/>
+          <div class="srv-card-img-ov"></div>
+        </div>
+        <div class="srv-card-body">
+          <div class="srv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22"><path d="M18 3a3 3 0 01-3 3H3l3 3 3-3H6"/><path d="M13 8l-4 4 4 4 4-4-4-4z"/></svg></div>
+          <h3>Peinture & Rénovation</h3>
+          <p>Peinture intérieure/extérieure, ravalement de façade, plâtrerie, enduits — travail soigné et garanti.</p>
+          <a href="indexservice.html" class="srv-link">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+      <div class="srv-card rev">
+        <div class="srv-card-img">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&h=400&fit=crop&auto=format&q=80" alt="Maintenance domicile Charleville"/>
+          <div class="srv-card-img-ov"></div>
+        </div>
+        <div class="srv-card-body">
+          <div class="srv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>Maintenance à Domicile</h3>
+          <p>Plomberie, électricité, serrurerie, petits travaux — intervention rapide partout dans les Ardennes.</p>
+          <a href="indexservice.html" class="srv-link">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+      <div class="srv-card rev">
+        <div class="srv-card-img">
+          <img src="https://images.unsplash.com/photo-1600518464441-9154a4dea21b?w=600&h=400&fit=crop&auto=format&q=80" alt="Déménagement livraison Ardennes"/>
+          <div class="srv-card-img-ov"></div>
+        </div>
+        <div class="srv-card-body">
+          <div class="srv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+          <h3>Livraison & Déménagement</h3>
+          <p>Transport de meubles, livraison de colis, aide au déménagement — rapide, soigné et abordable.</p>
+          <a href="indexservice.html" class="srv-link">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="tc rev" style="margin-top:44px">
+      <a href="indexservice.html" class="btn btn-amber btn-lg">Voir Tous nos Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-sec sec-sm">
+  <div class="stats-pat"></div>
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-it rev"><strong class="counter" data-target="500">0</strong><p>Clients Satisfaits</p></div>
+      <div class="stat-it rev"><strong class="counter" data-target="8">0</strong><p>Ans d'Expérience</p></div>
+      <div class="stat-it rev"><strong class="counter" data-target="6">0</strong><p>Types de Services</p></div>
+      <div class="stat-it rev"><strong><span class="counter" data-target="100">0</span>%</strong><p>Devis Gratuit</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-sec sec">
+  <div class="wrap">
+    <div class="tc rev"><div class="chip">Avis Clients</div></div>
+    <h2 class="h2 tc rev">Ils Nous Font <span>Confiance</span></h2>
+    <div class="testi-grid" style="margin-top:56px">
+      <div class="tcard rev">
+        <div class="tcard-head">
+          <div class="tcard-av"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face&auto=format&q=80" alt="Marie L."/></div>
+          <div><h4>Marie L.</h4><p>Charleville-Mézières</p><div class="tc-stars">★★★★★</div></div>
+        </div>
+        <p>"Excellent travail de peinture dans mon appartement ! Moustafa est très professionnel, propre et ponctuel. Le résultat est impeccable. Je recommande sans hésitation !"</p>
+      </div>
+      <div class="tcard feat rev">
+        <div class="feat-badge">Top Avis</div>
+        <div class="tcard-head">
+          <div class="tcard-av"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face&auto=format&q=80" alt="Jean-Pierre M."/></div>
+          <div><h4>Jean-Pierre M.</h4><p>Sedan, Ardennes</p><div class="tc-stars">★★★★★</div></div>
+        </div>
+        <p>"J'ai fait appel à Mous Multiservice pour un déménagement complet. Service rapide, soigneux avec les meubles, prix très correct. Une vraie équipe de professionnels !"</p>
+      </div>
+      <div class="tcard rev">
+        <div class="tcard-head">
+          <div class="tcard-av"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face&auto=format&q=80" alt="Sophie D."/></div>
+          <div><h4>Sophie D.</h4><p>Reims, Grand Est</p><div class="tc-stars">★★★★★</div></div>
+        </div>
+        <p>"Intervention de plomberie le lendemain de mon appel. Travail rapide et efficace. Tarif honnête et devis respecté à la lettre. Bravo Mous Multiservice !"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="wrap">
+    <h2>Besoin d'un Professionnel ?</h2>
+    <p>Contactez-nous dès maintenant — devis gratuit en moins de 2h</p>
+    <a href="indexcontact.html" class="btn btn-dark btn-lg">
+      Demander un Devis Gratuit
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-brand">
+      <img class="ft-logo-img" src="logo.png" alt="Mous Multiservice"/>
+      <p>Votre partenaire multiservice de confiance à Charleville-Mézières et dans les Ardennes.</p>
+      <address>
+        <strong style="color:white;font-size:.88rem">Hraiba Moustafa</strong><br/>
+        26 rue Pierre Brossolette<br/>08000 Charleville-Mézières, France<br/>
+        <a href="tel:+33767343075">📞 07 67 34 30 75</a><br/>
+        <a href="mailto:Moustafa.hraiba@laposte.net">✉ Moustafa.hraiba@laposte.net</a>
+      </address>
+      <div class="ft-social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" width="17"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="https://wa.me/33767343075" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" width="17"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+      </div>
+    </div>
+    <div class="ft-cols">
+      <div class="ft-col">
+        <h4>Services</h4>
+        <a href="indexservice.html">Peinture & Rénovation</a>
+        <a href="indexservice.html">Maintenance à Domicile</a>
+        <a href="indexservice.html">Livraison & Déménagement</a>
+        <a href="indexservice.html">Nettoyage Professionnel</a>
+        <a href="indexservice.html">Cosmétiques & Beauté</a>
+        <a href="indexservice.html">Réseau de Professionnels</a>
+      </div>
+      <div class="ft-col">
+        <h4>Entreprise</h4>
+        <a href="indexabout.html">À Propos</a>
+        <a href="indexabout.html">Notre Histoire</a>
+        <a href="indexcontact.html">Contact</a>
+        <a href="#">Mentions légales</a>
+        <a href="#">Confidentialité</a>
+      </div>
+      <div class="ft-col">
+        <h4>Contact Direct</h4>
+        <a href="tel:+33767343075">📞 07 67 34 30 75</a>
+        <a href="mailto:Moustafa.hraiba@laposte.net">✉ Moustafa.hraiba@laposte.net</a>
+        <span>26 rue Pierre Brossolette</span>
+        <span>08000 Charleville-Mézières</span>
+        <span>France 🇫🇷</span>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2025 Mous Multiservice – Hraiba Moustafa. Tous droits réservés.</p>
+    <div class="ft-links"><a href="#">Mentions légales</a><a href="#">Confidentialité</a></div>
+  </div>
+</footer>
+
+<script>
+// LOADER
+window.addEventListener('load',()=>{setTimeout(()=>{document.getElementById('loader').classList.add('out');},1800);});
+// NAV SCROLL
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>30);},{passive:true});
+// MOBILE MENU
+function toggleMob(){document.getElementById('hamburger').classList.toggle('on');document.getElementById('mob-menu').classList.toggle('on');}
+// REVEAL
+const RO=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');RO.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -50px 0px'});
+document.querySelectorAll('.rev,.rev-l,.rev-r').forEach((el,i)=>{el.style.transitionDelay=(i*0.045)+'s';RO.observe(el);});
+// COUNTERS
+const done=new Set();
+const CO=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)animC(e.target);});},{threshold:0.5});
+document.querySelectorAll('.counter').forEach(el=>CO.observe(el));
+function animC(el){if(done.has(el))return;done.add(el);const t=parseInt(el.dataset.target),d=1800,s=performance.now();(function tick(n){const p=Math.min((n-s)/d,1),e=1-Math.pow(1-p,3);el.textContent=Math.floor(e*t).toLocaleString();if(p<1)requestAnimationFrame(tick);else el.textContent=t.toLocaleString();})(performance.now());}
+// ESC
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.getElementById('hamburger').classList.remove('on');document.getElementById('mob-menu').classList.remove('on');}});
+</script>
+</body>
+</html>
